@@ -205,3 +205,13 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# --- Large artifacts (do not push to GitHub) ---
+data/processed/*.h5ad
+data/processed/*.h5ad.gz
+*.h5ad
+*.h5ad.gz
+
+# (optional) if raw data is huge, ignore it too
+# data/raw/
+
